@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌍 Page reset and base styles */
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth; /* smooth scroll for anchor links */
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #000010; /* deep black-blue */
+  color: white;
+  overflow-x: hidden;
+}
+
+/* ✨ Neon pulse animation for glowing text/buttons */
+@keyframes neon-pulse {
+  0% {
+    filter: drop-shadow(0 0 6px rgba(0, 255, 153, 0.6));
+    transform: translateY(0);
+  }
+  50% {
+    filter: drop-shadow(0 0 20px rgba(0, 255, 153, 1));
+    transform: translateY(-2px);
+  }
+  100% {
+    filter: drop-shadow(0 0 6px rgba(0, 255, 153, 0.6));
+    transform: translateY(0);
+  }
+}
+
+/* 💡 Custom class for glowing text */
+.text-neon {
+  color: #00ff99;
+  text-shadow: 
+    0 0 5px rgba(0, 255, 153, 0.8),
+    0 0 15px rgba(0, 255, 153, 0.6),
+    0 0 30px rgba(0, 255, 153, 0.4);
+}
+
+/* 🌈 Optional glowing border utility */
+.border-neon {
+  border-color: #00ff99 !important;
+  box-shadow: 0 0 10px rgba(0, 255, 153, 0.4);
+}
+
+/* 🔆 Hover glow for buttons/links */
+.hover-glow:hover {
+  text-shadow: 
+    0 0 10px rgba(0, 255, 153, 0.9),
+    0 0 20px rgba(0, 255, 153, 0.8);
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+}
